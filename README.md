@@ -1,5 +1,7 @@
 # ClipMint — Free Online Video Editor in Your Browser (No Uploads, No Watermark)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Free online video editor that runs entirely in the visitor's browser.
 Trim, split and merge clips, add text/title templates and transitions,
 voiceover capture, and GIF/video export — plus two standalone tools:
@@ -35,3 +37,7 @@ Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
 ---
 
 ⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
+
+## License
+
+MIT © 2026 Rishi Bapna — see [LICENSE](LICENSE).
