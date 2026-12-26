@@ -1,4 +1,4 @@
-# ClipMint
+# ClipMint — Free Online Video Editor in Your Browser (No Uploads, No Watermark)
 
 Free online video editor that runs entirely in the visitor's browser.
 Trim, split and merge clips, add text/title templates and transitions,
@@ -21,3 +21,17 @@ npm run dev      # http://localhost:3000
 npm run build    # production build (must pass with zero TS errors)
 npm test
 ```
+
+## More free tools (Mint family)
+
+- [ToolMint](https://toolmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/toolmint)
+- [PDFMint](https://pdfmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pdfmint)
+- [PixelMint](https://pixelmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pixelmint)
+
+## Author
+
+Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
+
+---
+
+⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
