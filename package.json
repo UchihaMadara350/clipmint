@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "mp4-muxer": "^5.2.2",
+    "next": "^16.4.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "name": "clipmint",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "esbuild tests/all.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/clipmint-tests.mjs --log-level=error && node node_modules/.cache/clipmint-tests.mjs"
+  },
+  "version": "0.1.0"
+}
